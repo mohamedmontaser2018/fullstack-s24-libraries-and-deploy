@@ -1,0 +1,11 @@
+body { padding-top: 56px; }
+#intro-example {
+  height: 500px;
+  background-image: url("https://mdbcdn.b-cdn.net/img/new/slides/041.webp");
+}
+.section-title { border-left: 5px solid #3b71ca; padding-left: 12px; margin-bottom: 1.5rem; }
+/* custom animation settings on top of animate.css */
+.ahmed { animation-duration: 3s; animation-delay: .5s; }
+.font-playwrite { font-family: "Playwrite BE WAL Guides", cursive; font-weight: 400; font-style: normal; }
+.font-syne { font-family: "Syne Tactile", system-ui; font-weight: 400; }
+.lorem { min-height: 60vh; }
